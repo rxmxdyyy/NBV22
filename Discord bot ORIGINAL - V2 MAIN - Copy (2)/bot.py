@@ -25,8 +25,8 @@ from bias_engine import run_full_bias_analysis
 from embed_builder import build_bias_embed, build_why_embed, build_events_embed
 
 # ── Config ────────────────────────────────────────────────────────────────────
-TOKEN      = os.getenv("DISCORD_TOKEN", "MTQ3NzkwMTg5NjQ5OTg1OTU3OQ.GlWwjF.MLXSpZiyRdMBeI9iZkEdOZuf43s6TVOTQRY0t4")
-CHANNEL_ID = int(os.getenv("BIAS_CHANNEL_ID", "1477903978712010831"))
+TOKEN      = os.getenv("DISCORD_TOKEN")
+CHANNEL_ID = int(os.getenv("BIAS_CHANNEL_ID"))
 DAILY_TIME = time(hour=7, minute=0, tzinfo=pytz.timezone("America/New_York"))
 
 if not TOKEN:
@@ -181,4 +181,5 @@ async def on_ready():
 # ── Entry point ───────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
+
     bot.run(TOKEN)
